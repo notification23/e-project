@@ -1,0 +1,133 @@
+body {
+    background-color: #faecdb;
+
+}
+
+.loader{
+font-family: 'Times New Roman', Times, serif;
+}
+
+/* Navbar Hover & Active Effect */
+.navbar .nav-link {
+    position: relative;
+    margin-left: 10px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    /* color: black; */
+
+}
+
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    background: #ffc107;
+    color: #000 !important;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+/* home page main cards un  main us kam kyua hain  */
+
+
+  /* Card */
+  .course-card {
+    background-color: #ffffff;
+    border: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  /* Card Hover Lift */
+  .course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  }
+
+  /* Image Hover */
+  .img-hover {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .img-hover img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .course-card:hover .img-hover img {
+    transform: scale(1.1);
+  }
+
+  .img-hover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  .course-card:hover .img-hover::after {
+    opacity: 1;
+  }
+
+  /* Text */
+  .course-title {
+    color: black;
+    font-weight: 700;
+  }
+
+  .view-link {
+    color: #28a745;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .view-link:hover {
+    text-decoration: underline;
+  }
+    /* footer */
+
+.footer {
+  margin-top: 80px;
+}
+
+.footer h5 {
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: #cccccc;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #cccccc;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffc107;
+  padding-left: 5px;
+}
+
+.footer-social a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 20px;
+  color: #cccccc;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #ffc107;
+  transform: translateY(-3px);
+}

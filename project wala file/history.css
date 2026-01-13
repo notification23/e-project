@@ -1,0 +1,110 @@
+body{
+    background:#faecdb;
+  }
+
+  /* Navbar Hover & Active Effect */
+.navbar .nav-link {
+    position: relative;
+    margin-left: 10px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    /* color: black; */
+
+}
+
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    background: #ffc107;
+    color: #000 !important;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* card 1-4 */
+
+.history-card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.history-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.history-img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.history-content {
+  background-color: #f5f3f0;   /* ✅ updated darker shade */
+  color: #2c2c2c;
+}
+
+.year-badge {
+  display: inline-block;
+  background-color: #2c2c2c;
+  color: #ffffff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.card-body h5 {
+  margin-top: 8px;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+
+ /* footer */
+
+.footer {
+  margin-top: 80px;
+}
+
+.footer h5 {
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: #cccccc;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #cccccc;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffc107;
+  padding-left: 5px;
+}
+
+.footer-social a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 20px;
+  color: #cccccc;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #ffc107;
+  transform: translateY(-3px);
+}
